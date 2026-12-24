@@ -1,0 +1,23 @@
+{
+  "name": "com.arvi.stand-up",
+  "displayName": "[ArVi] Stand Up",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "Restore full-body tracking while using VRChat stations. Adds Settings / Stand Up via VRCFury.",
+  "keywords": [
+    "vrchat",
+    "avatar",
+    "fbt",
+    "vrcfury"
+  ],
+  "author": {
+    "name": "ArVi (UndefinedSignal)",
+    "url": "https://github.com/UndefinedSignal"
+  },
+  "license": "MIT",
+  "vpmDependencies": {
+    "com.vrchat.avatars": ">=3.10.7",
+    "com.vrcfury.vrcfury": ">=1.1529.0"
+  },
+  "changelogUrl": "https://github.com/UndefinedSignal/arvi-vrc-tools/blob/main/Packages/com.arvi.stand-up/CHANGELOG.md"
+}

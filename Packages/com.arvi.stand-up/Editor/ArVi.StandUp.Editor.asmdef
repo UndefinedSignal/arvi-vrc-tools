@@ -1,0 +1,12 @@
+{
+  "name": "ArVi.StandUp.Editor",
+  "rootNamespace": "ArVi.StandUp.Editor",
+  "references": [
+    "VRC.SDKBase.Editor.BuildPipeline",
+    "VRC.SDK3A",
+    "VRC.SDKBase"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}
